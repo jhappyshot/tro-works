@@ -3,7 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Completed Projects | Tro-Works</title>
+    <title>Completed Projects | Tro-Works LLC — Troy & Dayton, OH</title>
+    <meta name="description" content="See completed construction and remodeling work by Tro-Works LLC, serving homeowners and investors in Troy, OH and the greater Dayton area.">
+    <link rel="canonical" href="https://tro-works.com/completed-projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tro-Works LLC">
+    <meta property="og:title" content="Completed Projects | Tro-Works LLC — Troy & Dayton, OH">
+    <meta property="og:description" content="See completed construction and remodeling work by Tro-Works LLC, serving homeowners and investors in Troy, OH and the greater Dayton area.">
+    <meta property="og:url" content="https://tro-works.com/completed-projects.html">
+    <meta property="og:image" content="https://tro-works.com/images/Exterior-after.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <style>
         * {
@@ -401,59 +411,11 @@
             <!-- PROJECT 1 -->
             <div class="project-row">
                 <div class="photo-container" onclick="openLightbox(1, 'before')">
-                    <img src="images/project1-before.jpg" alt="Before">
-                    <div class="photo-label">BEFORE</div>
-                </div>
-                <div class="photo-container" onclick="openLightbox(1, 'after')">
-                    <img src="images/project1-after.jpg" alt="After">
-                    <div class="photo-label">AFTER</div>
-                </div>
-            </div>
-
-            <!-- PROJECT 2 -->
-            <div class="project-row">
-                <div class="photo-container" onclick="openLightbox(2, 'before')">
-                    <img src="images/project2-before.jpg" alt="Before">
-                    <div class="photo-label">BEFORE</div>
-                </div>
-                <div class="photo-container" onclick="openLightbox(2, 'after')">
-                    <img src="images/project2-after.jpg" alt="After">
-                    <div class="photo-label">AFTER</div>
-                </div>
-            </div>
-
-            <!-- PROJECT 3 -->
-            <div class="project-row">
-                <div class="photo-container" onclick="openLightbox(3, 'before')">
-                    <img src="images/project3-before.jpg" alt="Before">
-                    <div class="photo-label">BEFORE</div>
-                </div>
-                <div class="photo-container" onclick="openLightbox(3, 'after')">
-                    <img src="images/project3-after.jpg" alt="After">
-                    <div class="photo-label">AFTER</div>
-                </div>
-            </div>
-
-            <!-- PROJECT 4 -->
-            <div class="project-row">
-                <div class="photo-container" onclick="openLightbox(4, 'before')">
                     <img src="images/project4-before.jpg" alt="Before">
                     <div class="photo-label">BEFORE</div>
                 </div>
-                <div class="photo-container" onclick="openLightbox(4, 'after')">
+                <div class="photo-container" onclick="openLightbox(1, 'after')">
                     <img src="images/project4-after.jpg" alt="After">
-                    <div class="photo-label">AFTER</div>
-                </div>
-            </div>
-
-            <!-- PROJECT 5 -->
-            <div class="project-row">
-                <div class="photo-container" onclick="openLightbox(5, 'before')">
-                    <img src="images/project5-before.jpg" alt="Before">
-                    <div class="photo-label">BEFORE</div>
-                </div>
-                <div class="photo-container" onclick="openLightbox(5, 'after')">
-                    <img src="images/Project5-after.jpg" alt="After">
                     <div class="photo-label">AFTER</div>
                 </div>
             </div>
@@ -475,89 +437,13 @@
     <!-- Lightbox for PROJECT 1 -->
     <div class="lightbox" id="lightbox-1">
         <button class="close-lightbox" onclick="closeLightbox(1)">×</button>
-        <button class="nav-arrow prev" onclick="navigateProject(1, -1)" id="prev-1">←</button>
+        <button class="nav-arrow prev" onclick="navigateProject(1, -1)" id="prev-1" disabled>←</button>
         <button class="nav-arrow next" onclick="navigateProject(1, 1)" id="next-1">→</button>
         <div class="lightbox-content">
             <div class="lightbox-images">
                 <div class="lightbox-photo" id="photo-1">
-                    <img src="images/project1-before.jpg" alt="Project 1" id="img-1">
+                    <img src="images/project4-before.jpg" alt="Project 1" id="img-1">
                     <div class="lightbox-label" id="label-1">BEFORE</div>
-                </div>
-            </div>
-            <div class="lightbox-description">
-                <h3></h3>
-                <p></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Lightbox for PROJECT 2 -->
-    <div class="lightbox" id="lightbox-2">
-        <button class="close-lightbox" onclick="closeLightbox(2)">×</button>
-        <button class="nav-arrow prev" onclick="navigateProject(2, -1)" id="prev-2">←</button>
-        <button class="nav-arrow next" onclick="navigateProject(2, 1)" id="next-2">→</button>
-        <div class="lightbox-content">
-            <div class="lightbox-images">
-                <div class="lightbox-photo" id="photo-2">
-                    <img src="images/project2-before.jpg" alt="Project 2" id="img-2">
-                    <div class="lightbox-label" id="label-2">BEFORE</div>
-                </div>
-            </div>
-            <div class="lightbox-description">
-                <h3></h3>
-                <p></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Lightbox for PROJECT 3 -->
-    <div class="lightbox" id="lightbox-3">
-        <button class="close-lightbox" onclick="closeLightbox(3)">×</button>
-        <button class="nav-arrow prev" onclick="navigateProject(3, -1)" id="prev-3">←</button>
-        <button class="nav-arrow next" onclick="navigateProject(3, 1)" id="next-3">→</button>
-        <div class="lightbox-content">
-            <div class="lightbox-images">
-                <div class="lightbox-photo" id="photo-3">
-                    <img src="images/project3-before.jpg" alt="Project 3" id="img-3">
-                    <div class="lightbox-label" id="label-3">BEFORE</div>
-                </div>
-            </div>
-            <div class="lightbox-description">
-                <h3></h3>
-                <p></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Lightbox for PROJECT 4 -->
-    <div class="lightbox" id="lightbox-4">
-        <button class="close-lightbox" onclick="closeLightbox(4)">×</button>
-        <button class="nav-arrow prev" onclick="navigateProject(4, -1)" id="prev-4">←</button>
-        <button class="nav-arrow next" onclick="navigateProject(4, 1)" id="next-4">→</button>
-        <div class="lightbox-content">
-            <div class="lightbox-images">
-                <div class="lightbox-photo" id="photo-4">
-                    <img src="images/project4-before.jpg" alt="Project 4" id="img-4">
-                    <div class="lightbox-label" id="label-4">BEFORE</div>
-                </div>
-            </div>
-            <div class="lightbox-description">
-                <h3></h3>
-                <p></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Lightbox for PROJECT 5 -->
-    <div class="lightbox" id="lightbox-5">
-        <button class="close-lightbox" onclick="closeLightbox(5)">×</button>
-        <button class="nav-arrow prev" onclick="navigateProject(5, -1)" id="prev-5">←</button>
-        <button class="nav-arrow next" onclick="navigateProject(5, 1)" id="next-5">→</button>
-        <div class="lightbox-content">
-            <div class="lightbox-images">
-                <div class="lightbox-photo" id="photo-5">
-                    <img src="images/project5-before.jpg" alt="Project 5" id="img-5">
-                    <div class="lightbox-label" id="label-5">BEFORE</div>
                 </div>
             </div>
             <div class="lightbox-description">
@@ -590,20 +476,19 @@
     </section>
 
     <footer>
-        <p>&copy; 2026 Tro-Works. Quality craftsmanship for homeowners and property investors.</p>
+        <p>Tro-Works LLC &bull; Troy, OH &bull; Serving the Greater Dayton Area</p>
+        <!-- NOTE: placeholder number, replace with Tro-Works LLC's real public phone number before publishing -->
+        <p><a href="tel:+19372072946" style="color: var(--accent-light); text-decoration: none;">(937) 207-2946</a></p>
+        <p>&copy; 2026 Tro-Works LLC. Quality craftsmanship for homeowners and property investors.</p>
     </footer>
 
     <script>
         // Total number of projects - UPDATE THIS when you add more projects
-        const totalProjects = 5;
+        const totalProjects = 1;
 
         // Store project data
         const projectData = {
-            1: { before: 'images/project1-before.jpg', after: 'images/project1-after.jpg' },
-            2: { before: 'images/project2-before.jpg', after: 'images/project2-after.jpg' },
-            3: { before: 'images/project3-before.jpg', after: 'images/project3-after.jpg' },
-            4: { before: 'images/project4-before.jpg', after: 'images/project4-after.jpg' },
-            5: { before: 'images/project5-before.jpg', after: 'images/Project5-after.jpg' }
+            1: { before: 'images/project4-before.jpg', after: 'images/project4-after.jpg' }
         };
 
         let currentView = {}; // Tracks which view (before/after) each project is showing

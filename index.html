@@ -3,8 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tro-Works | Turnkey Solutions for Residential Real Estate Contracts</title>
+    <title>Tro-Works LLC | Construction & Remodeling in Troy & Dayton, OH</title>
+    <meta name="description" content="Tro-Works LLC provides full-service construction and remodeling for homeowners and real estate investors in Troy, OH and the greater Dayton area — kitchens, bathrooms, flooring, and more.">
+    <link rel="canonical" href="https://tro-works.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tro-Works LLC">
+    <meta property="og:title" content="Tro-Works LLC | Construction & Remodeling in Troy & Dayton, OH">
+    <meta property="og:description" content="Tro-Works LLC provides full-service construction and remodeling for homeowners and real estate investors in Troy, OH and the greater Dayton area — kitchens, bathrooms, flooring, and more.">
+    <meta property="og:url" content="https://tro-works.com/">
+    <meta property="og:image" content="https://tro-works.com/images/Exterior-after.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800;900&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Tro-Works LLC",
+      "description": "Full-service construction and remodeling contractor serving homeowners and real estate investors.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Troy",
+        "addressRegion": "OH",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Dayton, OH"
+      },
+      "telephone": "+1-937-207-2946",
+      "priceRange": "$$"
+    }
+    </script>
     <style>
         * {
             margin: 0;
@@ -269,6 +299,9 @@
             transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
+            display: block;
+            text-decoration: none;
+            color: inherit;
         }
 
         .service-card::before {
@@ -331,6 +364,9 @@
             width: 100%;
             height: 100%;
             overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
         }
 
         .before-after-slider img {
@@ -340,6 +376,9 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            -webkit-user-drag: none;
+            user-drag: none;
+            pointer-events: none;
         }
 
         .after-image {
@@ -412,52 +451,6 @@
             font-family: 'Syne', sans-serif;
             font-size: 1.3rem;
             margin-bottom: 0.5rem;
-        }
-
-        /* Updates Section */
-        .updates {
-            padding: 6rem 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .updates-list {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .update-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            border-left: 4px solid var(--accent);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-            transition: all 0.3s ease;
-        }
-
-        .update-card:hover {
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .update-date {
-            font-family: 'Syne', sans-serif;
-            color: var(--accent);
-            font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .update-card h3 {
-            font-family: 'Syne', sans-serif;
-            font-size: 1.5rem;
-            margin-bottom: 0.75rem;
-            color: var(--primary);
-        }
-
-        .update-card p {
-            color: var(--text-light);
-            line-height: 1.7;
         }
 
         /* Newsletter Section */
@@ -636,11 +629,11 @@
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="navbar-container">
-            <a href="index.html" class="company-name">Tro<span>-Works</span></a>
+            <a href="index.html" class="company-name">Tro<span>-Works</span> LLC</a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#services">Services</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#updates">Updates</a></li>
+                <li><a href="media.html">Follow Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
@@ -654,7 +647,7 @@
                 Built Right.
                 <span class="highlight">Finished Fast.</span>
             </h1>
-            <p>Full-service construction and remodeling for homeowners and real estate investors — from single-room refreshes to complete property rehabs.</p>
+            <p>Full-service construction and remodeling for homeowners and real estate investors in Troy, OH and the greater Dayton area — from single-room refreshes to complete property rehabs.</p>
             <div class="cta-group">
                 <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
                 <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
@@ -666,37 +659,37 @@
     <section class="services" id="services">
         <div class="section-header">
             <h2>Our Services</h2>
-            <p>Complete remodeling solutions tailored for rental and residential properties</p>
+            <p>Complete remodeling solutions tailored for rental and residential properties in Troy, OH and the greater Dayton area</p>
         </div>
         <div class="services-grid">
-            <div class="service-card">
+            <a href="kitchen-projects.html" class="service-card">
                 <h3>Kitchen Remodeling</h3>
                 <p>Modern kitchen upgrades that appeal to tenants and increase property value. From countertops to complete overhauls.</p>
-            </div>
-            <div class="service-card">
+            </a>
+            <a href="bathroom-projects.html" class="service-card">
                 <h3>Bathroom Renovations</h3>
                 <p>Stylish, functional bathroom updates. We handle everything from fixtures to full gut renovations.</p>
-            </div>
-            <div class="service-card">
+            </a>
+            <a href="interior-projects.html" class="service-card">
                 <h3>Interior Updates</h3>
                 <p>Fresh paint, flooring, trim work, and finishing touches that make properties rent-ready.</p>
-            </div>
-            <div class="service-card">
+            </a>
+            <a href="flooring-projects.html" class="service-card">
                 <h3>Flooring Installation</h3>
                 <p>Luxury vinyl plank, laminate, and tile flooring solutions. Durable, attractive floors that stand up to everyday wear and tear.</p>
-            </div>
-            <div class="service-card">
+            </a>
+            <a href="general-repairs-projects.html" class="service-card">
                 <h3>General Repairs</h3>
                 <p>Skilled handyman services for all those necessary fixes before listing or between tenants.</p>
-            </div>
-            <div class="service-card">
-                <h3>Exterior Work</h3>
-                <p>Boost curb appeal with siding, windows, decks, and outdoor improvements.</p>
-            </div>
-            <div class="service-card">
-                <h3>Full Property Rehabs</h3>
-                <p>End-to-end transformations for investment properties. Coordinated project management from start to finish.</p>
-            </div>
+            </a>
+            <a href="windows-doors-projects.html" class="service-card">
+                <h3>Windows & Doors</h3>
+                <p>Energy-efficient window and door replacements that improve comfort and curb appeal.</p>
+            </a>
+            <a href="siding-projects.html" class="service-card">
+                <h3>Siding</h3>
+                <p>Durable, low-maintenance siding installations that transform a property's exterior.</p>
+            </a>
         </div>
     </section>
 
@@ -730,31 +723,6 @@
         <a href="projects.html" class="btn btn-primary" style="font-size: 1.1rem;">See More Recent Projects</a>
     </div>
 
-    <!-- Updates Section -->
-    <section class="updates" id="updates">
-        <div class="section-header">
-            <h2>Monthly Updates</h2>
-            <p>Stay informed about our latest projects, tips, and industry insights</p>
-        </div>
-        <div class="updates-list">
-            <div class="update-card">
-                <div class="update-date">July 6, 2026</div>
-                <h3>Why Luxury Vinyl Plank Is Our Go-To Flooring Recommendation</h3>
-                <p>It handles moisture, pets, and daily traffic better than hardwood or laminate — and it looks just as good. Here's what we've been installing in nearly every recent rehab and remodel...</p>
-            </div>
-            <div class="update-card">
-                <div class="update-date">June 22, 2026</div>
-                <h3>Completed: Whole-Floor Flooring Replacements Across Three Properties</h3>
-                <p>We just wrapped up new plank flooring installs at three separate residences, including a finished attic bonus room. Check out the Flooring Projects gallery to see the results...</p>
-            </div>
-            <div class="update-card">
-                <div class="update-date">June 8, 2026</div>
-                <h3>Planning a Summer Renovation? Here's What to Book Now</h3>
-                <p>Summer is our busiest season for full rehabs and exterior work. If you're planning a project for later this year, now's the time to get on the schedule...</p>
-            </div>
-        </div>
-    </section>
-
     <!-- Newsletter Signup Section -->
     <section class="newsletter">
         <div class="newsletter-container">
@@ -775,8 +743,8 @@
         <div class="contact-container">
             <h2>Get Your Free Quote</h2>
             <p class="contact-intro">Ready to start your project? Let's discuss the details and get you a detailed estimate.</p>
-            <!-- NOTE: update the Formspree form ID below to Tro-Works' own form endpoint before going live -->
-            <form class="contact-form" action="https://formspree.io/f/mlgozdra" method="POST">
+            <form class="contact-form" action="https://formspree.io/f/xojgdwql" method="POST">
+                <input type="hidden" name="_subject" value="New quote request from Tro-Works LLC website">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">Your Name</label>
@@ -806,7 +774,10 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Tro-Works. Quality craftsmanship for homeowners and property investors.</p>
+        <p>Tro-Works LLC &bull; Troy, OH &bull; Serving the Greater Dayton Area</p>
+        <!-- NOTE: placeholder number, replace with Tro-Works LLC's real public phone number before publishing -->
+        <p><a href="tel:+19372072946" style="color: var(--accent-light); text-decoration: none;">(937) 207-2946</a></p>
+        <p>&copy; 2026 Tro-Works LLC. Quality craftsmanship for homeowners and property investors.</p>
     </footer>
 
     <script>
@@ -851,12 +822,14 @@
                 afterImage.style.clipPath = `inset(0 ${100 - percentage}% 0 0)`;
             }
 
-            handle.addEventListener('mousedown', () => {
+            handle.addEventListener('mousedown', (e) => {
                 isDragging = true;
+                e.preventDefault();
             });
 
             document.addEventListener('mousemove', (e) => {
                 if (isDragging) {
+                    e.preventDefault();
                     updateSlider(e.clientX);
                 }
             });
@@ -896,6 +869,15 @@
             this.reset();
         });
 
+        // Clear the contact form when the page is restored via the browser
+        // back/forward button, so a submitted form doesn't stay filled out
+        window.addEventListener('pageshow', function(e) {
+            const navEntry = performance.getEntriesByType('navigation')[0];
+            if (e.persisted || (navEntry && navEntry.type === 'back_forward')) {
+                document.querySelector('.contact-form').reset();
+            }
+        });
+
         // Simple scroll reveal animation
         const observerOptions = {
             threshold: 0.1,
@@ -911,7 +893,7 @@
             });
         }, observerOptions);
 
-        document.querySelectorAll('.service-card, .portfolio-item, .update-card').forEach(el => {
+        document.querySelectorAll('.service-card, .portfolio-item').forEach(el => {
             el.style.opacity = '0';
             el.style.transform = 'translateY(20px)';
             el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';

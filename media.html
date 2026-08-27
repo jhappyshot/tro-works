@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Follow Us | Tro-Works LLC — Troy & Dayton, OH</title>
+    <meta name="description" content="Follow Tro-Works LLC on social media for the latest construction and remodeling project updates in Troy, OH and the greater Dayton area.">
+    <link rel="canonical" href="https://tro-works.com/media.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tro-Works LLC">
+    <meta property="og:title" content="Follow Us | Tro-Works LLC — Troy & Dayton, OH">
+    <meta property="og:description" content="Follow Tro-Works LLC on social media for the latest construction and remodeling project updates in Troy, OH and the greater Dayton area.">
+    <meta property="og:url" content="https://tro-works.com/media.html">
+    <meta property="og:image" content="https://tro-works.com/images/Exterior-after.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #12161d;
+            --primary-2: #1d2531;
+            --accent: #2f6fed;
+            --accent-light: #5b8ef7;
+            --bg: #f7f8fa;
+            --text: #24292f;
+            --text-light: #626b76;
+            --border: #e3e6ea;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #12161d 0%, #1d2531 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(47, 111, 237, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        header h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--accent-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .back-link:hover {
+            color: white;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .intro-text {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .intro-text h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .intro-text p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        /* Media Grid */
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Media Box - Easy to duplicate and modify */
+        .media-box {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: var(--text);
+            position: relative;
+        }
+
+        .media-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(47, 111, 237, 0.2);
+        }
+
+        .media-box:hover .media-icon {
+            transform: scale(1.1);
+        }
+
+        .media-content {
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .media-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .media-icon svg {
+            width: 36px;
+            height: 36px;
+        }
+
+        .media-icon.icon-facebook {
+            background: #1877f2;
+        }
+
+        .media-icon.icon-instagram {
+            background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+        }
+
+        .media-box h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--primary);
+        }
+
+        .media-box p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .media-count {
+            display: inline-block;
+            background: var(--bg);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .view-arrow {
+            position: absolute;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: 40px;
+            height: 40px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .media-box:hover .view-arrow {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0c10;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .media-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Follow Us</h1>
+        <p>Stay connected with Tro-Works LLC on social media</p>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <div class="container">
+        <div class="intro-text">
+            <h2>Find Us Online</h2>
+            <p>Follow along for project updates, before-and-afters, and behind-the-scenes looks at our work</p>
+        </div>
+
+        <div class="media-grid">
+
+            <!-- MEDIA BOX 1: Facebook -->
+            <!-- NOTE: replace href="#" with the real Tro-Works LLC Facebook page URL when the page goes live -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="media-box">
+                <div class="media-content">
+                    <div class="media-icon icon-facebook">
+                        <svg viewBox="0 0 24 24" fill="white" stroke="none">
+                            <path d="M13.9 21v-8.4h2.8l.4-3.3h-3.2V7.1c0-1 .3-1.6 1.6-1.6h1.7V2.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.7H8v3.3h2.8V21h3.1z"></path>
+                        </svg>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p>Project updates, community posts, and customer reviews</p>
+                    <span class="media-count">Coming Soon</span>
+                </div>
+                <div class="view-arrow">→</div>
+            </a>
+
+            <!-- MEDIA BOX 2: Instagram -->
+            <!-- NOTE: replace href="#" with the real Tro-Works LLC Instagram profile URL when the page goes live -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="media-box">
+                <div class="media-content">
+                    <div class="media-icon icon-instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="0.6" fill="white" stroke="none"></circle>
+                        </svg>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Before-and-after photos and behind-the-scenes project shots</p>
+                    <span class="media-count">Coming Soon</span>
+                </div>
+                <div class="view-arrow">→</div>
+            </a>
+
+            <!-- TO ADD MORE PLATFORMS:
+                 1. Copy one of the media boxes above (from <a href=... to </a>)
+                 2. Paste it here
+                 3. Change the href to the platform URL
+                 4. Add a matching .icon-yourplatform CSS rule with a brand-color background
+                 5. Swap in that platform's icon SVG
+                 6. Update the h3 title and description text
+                 That's it! Save and you're done.
+            -->
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Tro-Works LLC &bull; Troy, OH &bull; Serving the Greater Dayton Area</p>
+        <!-- NOTE: placeholder number, replace with Tro-Works LLC's real public phone number before publishing -->
+        <p><a href="tel:+19372072946" style="color: var(--accent-light); text-decoration: none;">(937) 207-2946</a></p>
+        <p>&copy; 2026 Tro-Works LLC. Quality craftsmanship for homeowners and property investors.</p>
+    </footer>
+</body>
+</html>

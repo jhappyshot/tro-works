@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Repairs in Troy & Dayton, OH | Tro-Works LLC</title>
+    <meta name="description" content="General handyman repair services from Tro-Works LLC, serving Troy, OH and the greater Dayton area.">
+    <link rel="canonical" href="https://tro-works.com/general-repairs-projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tro-Works LLC">
+    <meta property="og:title" content="General Repairs in Troy & Dayton, OH | Tro-Works LLC">
+    <meta property="og:description" content="General handyman repair services from Tro-Works LLC, serving Troy, OH and the greater Dayton area.">
+    <meta property="og:url" content="https://tro-works.com/general-repairs-projects.html">
+    <meta property="og:image" content="https://tro-works.com/images/Exterior-after.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #12161d;
+            --primary-2: #1d2531;
+            --accent: #2f6fed;
+            --accent-light: #5b8ef7;
+            --bg: #f7f8fa;
+            --text: #24292f;
+            --text-light: #626b76;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #12161d 0%, #1d2531 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(47, 111, 237, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        header h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--accent-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .back-link:hover {
+            color: white;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        /* Coming Soon Card */
+        .coming-soon {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            padding: 4rem 2.5rem;
+            text-align: center;
+        }
+
+        .coming-soon-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+        }
+
+        .coming-soon h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .coming-soon p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* ========================================
+             TO ADD PHOTOS TO THIS GALLERY:
+             1. Delete the .coming-soon block above
+             2. Add a .photo-grid of .photo-card blocks — copy the
+                pattern used in flooring-projects.html as a template
+             ======================================== */
+
+        /* Footer */
+        footer {
+            background: #0a0c10;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        /* Quote CTA Section */
+        .quote-cta {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            padding: 5rem 2rem;
+            text-align: center;
+            color: white;
+        }
+
+        .quote-cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quote-cta h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .quote-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+        }
+
+        .quote-cta .btn {
+            padding: 1.2rem 3rem;
+            font-size: 1.1rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 4px;
+            font-family: 'Syne', sans-serif;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .quote-cta .btn:hover {
+            background: #000;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>General Repairs</h1>
+        <p>Skilled handyman fixes completed before listing or between tenants</p>
+        <a href="projects.html" class="back-link">← Back to Categories</a>
+    </header>
+
+    <div class="container">
+        <div class="coming-soon">
+            <div class="coming-soon-icon">🔧</div>
+            <h2>Photos Coming Soon</h2>
+            <p>We're putting together our gallery of recent general repair work. Check back soon, or get in touch to see examples of our work directly.</p>
+        </div>
+    </div>
+
+    <!-- Quote CTA Section -->
+    <section class="quote-cta">
+        <div class="quote-cta-content">
+            <h2>Need Something Fixed?</h2>
+            <p>Get a free, detailed quote for your next repair project. We're here to help bring your vision to life.</p>
+            <a href="index.html#contact" class="btn">Get Your Free Quote</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Tro-Works LLC &bull; Troy, OH &bull; Serving the Greater Dayton Area</p>
+        <!-- NOTE: placeholder number, replace with Tro-Works LLC's real public phone number before publishing -->
+        <p><a href="tel:+19372072946" style="color: var(--accent-light); text-decoration: none;">(937) 207-2946</a></p>
+        <p>&copy; 2026 Tro-Works LLC. Quality craftsmanship for homeowners and property investors.</p>
+    </footer>
+</body>
+</html>
